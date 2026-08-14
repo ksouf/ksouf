@@ -20,7 +20,7 @@ positions, and those positions have to reconcile against settlement events that 
 out of order, or more than once. A discrepancy there isn't a display bug — it's a wrong answer
 to who owes whom, and that answer is a contract.
 
-**Fractional CTO** for Series A–B fintech and SaaS founders who need senior technical
+**Fractional CTO** for seed-to-Series A fintech and SaaS founders who need senior technical
 leadership without hiring for it full time. I embed with the team and make decisions rather
 than hand over a deck.
 
