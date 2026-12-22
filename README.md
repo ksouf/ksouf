@@ -47,10 +47,6 @@ engagements at a time, alongside Togethrust.
 
 Selected engagements:
 
-- **Bureau Veritas, Paris (Senior Consultant with Industrial Logic):** the Emerging Tech & AI
-  team's delivery model made AI results hard to repeat. An on-site 360° assessment, a hiring plan
-  with 5 job postings, CI/CD coaching on the internal AI platform, one board for every AI
-  initiative, and a 2027 delivery plan.
 - **Crypto bank, Zurich:** 40% faster delivery and 35% lower cloud cost.
 - **Mobility company, Dubai:** led four teams as interim head of engineering.
 
