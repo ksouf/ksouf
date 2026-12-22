@@ -1,14 +1,15 @@
-[![Khaled Souf, co-founder and CTO at Togethrust, selective fractional CTO and technical advisor](./assets/banner.png)](https://ksouf.com)
+[![Khaled Souf, co-founder and CPTO at Togethrust. Fractional CTO: AI from pilot to production](./assets/banner.png)](https://ksouf.com)
 
-Co-founder & CTO at [Togethrust](https://togethrust.com), an ACPR-supervised French fintech
-digitizing diaspora savings, incubated at the HEC Paris Incubator and Station F. Alongside it,
-I work selectively as a fractional CTO and technical advisor for Seed to Series B
-founders, and run technical due diligence for investors. 19+ years across France, Switzerland,
-Canada, the UAE and Tunisia.
+Co-founder & CPTO at [Togethrust](https://togethrust.com), an ACPR-supervised French fintech
+digitizing diaspora savings, incubated at the HEC Paris Incubator and Station F, where we ship
+with AI behind review gates and human approval. Alongside it, I work selectively as a
+fractional CTO for Seed to Series B founders, getting AI from pilot to production, and run
+technical due diligence for investors. Nearly 20 years across France, Switzerland, Canada, the
+UAE and Tunisia.
 
 ## What I'm doing now
 
-**[Togethrust](https://togethrust.com), co-founder and CTO.** One of three founders, based in Paris.
+**[Togethrust](https://togethrust.com), co-founder and CPTO.** One of three founders, based in Paris.
 
 The tontine is the rotating savings circle that families and colleagues have run on WhatsApp
 threads and spreadsheets for generations. We make it a regulated product: members join a pool,
@@ -29,8 +30,9 @@ to who owes whom, and that answer is a contract.
 
 ## Advisory
 
-I build a regulated fintech full-time. That is exactly why founders and investors bring me in.
-I take at most two client engagements at a time, alongside Togethrust.
+I ship AI to production inside a supervised fintech. I help other teams get theirs there. The
+problem comes first: AI goes where it earns its place over a simpler answer. I take at most two
+client engagements at a time, alongside Togethrust.
 
 | Engagement | Length | For | How it ends |
 | --- | --- | --- | --- |
@@ -38,13 +40,10 @@ I take at most two client engagements at a time, alongside Togethrust.
 | Engineering Velocity & Tech Audit | 2 to 4 weeks | Series A to B founders and CEOs whose engineering is slowing growth | A scored diagnostic and the 2 or 3 highest-leverage actions |
 | Technical Due Diligence | 1 to 2 weeks | VCs and investors, before a term sheet or a round | An architecture, compliance and team risk memo for the investment committee |
 
-Results, each from a single engagement:
-
-- **Crypto bank, Zurich:** 40% faster delivery and 35% lower cloud cost.
-- **Mobility company, Dubai:** four teams, 20% fewer ops tickets, 30% less tech debt.
-
-I've also mentored 100+ developers. Details at [ksouf.com](https://ksouf.com), or
-[book a free 30-min call](https://cal.com/khaled-souf-wthqet/discovery-call).
+At a crypto bank in Zurich, one engagement brought 40% faster delivery and 35% lower cloud
+cost. At a mobility company in Dubai, I led four teams as interim head of engineering. I've
+also mentored 100+ developers. Details at [ksouf.com](https://ksouf.com), or [book a free
+30-min call](https://cal.com/khaled-souf-wthqet/discovery-call).
 
 ## Origin
 
@@ -53,7 +52,7 @@ website-building duel on Tunisian national TV. [Full story](https://ksouf.com).
 
 ## Background
 
-19+ years across 5 countries, including banking systems at BNP Paribas, Société Générale,
+Nearly 20 years across 5 countries, including banking systems at BNP Paribas, Société Générale,
 Crédit Agricole, and Desjardins. Most of that time has gone into systems where being wrong is
 expensive: trading and back-office platforms, national infrastructure, and payments.
 

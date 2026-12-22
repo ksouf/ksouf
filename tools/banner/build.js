@@ -15,14 +15,14 @@ function text(font,str,x,y,size,fill,ls=0,right=false){
   console.log(str,Math.round(x0),Math.round(end));
   return `  <g fill="${fill}">\n${out.join('\n')}\n  </g>\n`;
 }
-const s=`<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Khaled Souf, Co-founder &amp; CTO at Togethrust. Selective fractional CTO and technical advisor. 19+ years, 5 countries, 50+ projects.">
+const s=`<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Khaled Souf, Co-founder &amp; CPTO at Togethrust. Fractional CTO: AI from pilot to production. 19+ years, 5 countries, 50+ projects.">
   <rect width="1280" height="320" fill="#F5F3EE"/>
   <rect x="0.5" y="0.5" width="1279" height="319" fill="none" stroke="#D8D3C8" stroke-width="1"/>
   <rect x="96" y="45" width="14" height="14" fill="#0E5A48"/>
-`+text(mono,'CO-FOUNDER & CTO, TOGETHRUST',124,61,26,'#0E5A48',.08)
+`+text(mono,'CO-FOUNDER & CPTO, TOGETHRUST',124,61,26,'#0E5A48',.08)
 +text(mono,'ksouf.com',1184,61,24,'#5E636B',.02,true)
 +text(serif,'Khaled Souf',92,164,112,'#14171A',-.015)
-+text(sans,'Selective fractional CTO and technical advisor',96,219,38,'#4B5058')
++text(sans,'Fractional CTO: AI from pilot to production',96,219,38,'#4B5058')
 +`  <rect x="96" y="246" width="1088" height="1" fill="#D8D3C8"/>
   <rect x="96" y="245" width="64" height="3" fill="#B3361F"/>
 `+text(mono,'19+ YEARS · 5 COUNTRIES · 50+ PROJECTS',96,287,26,'#4B5058',.08)+`</svg>\n`;
