@@ -1,6 +1,10 @@
-[![Khaled Souf, co-founder and CTO at Togethrust, fractional CTO for fintech](./assets/banner.png)](https://ksouf.com)
+[![Khaled Souf, co-founder and CTO at Togethrust, selective fractional CTO and technical advisor](./assets/banner.png)](https://ksouf.com)
 
-I'm CTO and co-founder of [Togethrust](https://togethrust.com), a French-regulated fintech (IFP, registered with ORIAS, ACPR-supervised) digitizing tontines and savings circles for African diaspora communities.
+Co-founder & CTO at [Togethrust](https://togethrust.com), an ACPR-supervised French fintech
+digitizing diaspora savings, incubated at the HEC Paris Incubator and Station F. Alongside it,
+I work selectively as a fractional CTO and technical advisor for Seed to Series B
+founders, and run technical due diligence for investors. 19+ years across France, Switzerland,
+Canada, the UAE and Tunisia.
 
 ## What I'm doing now
 
@@ -11,7 +15,10 @@ threads and spreadsheets for generations. We make it a regulated product: member
 contribute on a schedule, and receive the pot in turn, with identity verification, traced
 transfers, and loan contracts that hold up in front of a bank. Togethrust is registered with
 ORIAS as an Intermédiaire en Financement Participatif (n°24006639) and supervised by the
-Banque de France. We're incubated at HEC Paris, at Station F.
+Banque de France. We came through the HEC Paris Incubator, Station F, Founder Institute and
+Blue Factory.
+
+We rebuilt the platform in 10 days and took activation from 24% to 96%.
 
 The regulation is what shapes the data model. A pool isn't a pot of money we hold. It's a set
 of bilateral loans between members, which is what the IFP registration requires and what makes
@@ -20,22 +27,24 @@ positions, and those positions have to reconcile against settlement events that 
 out of order, or more than once. A discrepancy there isn't a display bug. It's a wrong answer
 to who owes whom, and that answer is a contract.
 
-**Fractional CTO** for seed-to-Series A fintech and SaaS founders who need senior technical
-leadership without hiring for it full time. I embed with the team and make decisions rather
-than hand over a deck.
+## Advisory
 
-| Engagement | Length | What it covers |
-| --- | --- | --- |
-| Fractional CTO | 3 to 6 months | Tech strategy, architecture decisions, hiring, team structure, regulatory guidance |
-| Tech audit & coaching | 2 weeks to 3 months | Architecture review, DORA metrics, CI/CD, developer experience, tech debt roadmap |
-| Tech due diligence | 2 to 3 weeks | Architecture, team and process review, scalability and risk assessment for VCs and M&A |
+I build a regulated fintech full-time. That is exactly why founders and investors bring me in.
+I take at most two client engagements at a time, alongside Togethrust.
 
-Recent results: cut delivery cycle time by 40% through CI/CD automation, reduced cloud spend
-by 35% via migration and rightsizing, and, leading four teams through a transition, cut
-operations tickets by 20% and technical debt by 30%. I've mentored 100+ developers.
+| Engagement | Length | For | How it ends |
+| --- | --- | --- | --- |
+| Fractional CTO | 3 to 6 months | Seed to Series A companies without a senior technical leader | Handover to a permanent CTO |
+| Engineering Velocity & Tech Audit | 2 to 4 weeks | Series A to B founders and CEOs whose engineering is slowing growth | A scored diagnostic and the 2 or 3 highest-leverage actions |
+| Technical Due Diligence | 1 to 2 weeks | VCs and investors, before a term sheet or a round | An architecture, compliance and team risk memo for the investment committee |
 
-Details and case studies at [ksouf.com](https://ksouf.com). To talk about an engagement,
-[book a call](https://cal.com/khaled-souf-wthqet).
+Results, each from a single engagement:
+
+- **Crypto bank, Zurich:** 40% faster delivery and 35% lower cloud cost.
+- **Mobility company, Dubai:** four teams, 20% fewer ops tickets, 30% less tech debt.
+
+I've also mentored 100+ developers. Details at [ksouf.com](https://ksouf.com), or
+[book a free 30-min call](https://cal.com/khaled-souf-wthqet/discovery-call).
 
 ## Origin
 
@@ -44,10 +53,9 @@ website-building duel on Tunisian national TV. [Full story](https://ksouf.com).
 
 ## Background
 
-18+ years building banking systems at BNP Paribas, Société Générale, Crédit Agricole, and
-Desjardins, across France, Switzerland, Canada, the UAE, and Tunisia. Most of that time has
-gone into systems where being wrong is expensive: trading and back-office platforms, national
-infrastructure, and payments.
+19+ years across 5 countries, including banking systems at BNP Paribas, Société Générale,
+Crédit Agricole, and Desjardins. Most of that time has gone into systems where being wrong is
+expensive: trading and back-office platforms, national infrastructure, and payments.
 
 Domain-Driven Design, TDD, and event-driven architecture, held honest by trunk-based
 development and DORA metrics as the feedback loop. Claude Code automation is heavy and daily
@@ -62,8 +70,8 @@ still write code.
 | **Platform** | GCP (Cloud Run), Terraform, GitHub Actions |
 | **Observability** | OpenTelemetry, Grafana, Sentry |
 
-I co-founded SOCRATES Canada (2019) and Software Crafters Montréal (2019 to 2021), and
-co-organize Romandie Software Crafters in Switzerland (2021 to 2024).
+I co-founded SOCRATES Canada (2019), and co-organized Software Crafters Montréal (2019 to
+2021) and Romandie Software Crafters in Switzerland (2021 to 2024).
 
 ## Speaking
 
@@ -97,7 +105,6 @@ microservices at Alpes Craft 2023. The full list is at
 - **LinkedIn:** [khaled-souf-cto](https://www.linkedin.com/in/khaled-souf-cto/)
 - **Togethrust:** [togethrust.com](https://togethrust.com)
 - **Email:** [khaled.souf@gmail.com](mailto:khaled.souf@gmail.com)
-- **Book a call:** [cal.com/khaled-souf-wthqet](https://cal.com/khaled-souf-wthqet)
+- **Book a free 30-min call:** [cal.com/khaled-souf-wthqet](https://cal.com/khaled-souf-wthqet/discovery-call)
 
-For fractional CTO work, technical due diligence, or an architecture review, email me or book
-directly. I reply to specifics faster than to introductions.
+For fractional CTO work, a tech audit, or technical due diligence, email me or book directly. I reply to specifics faster than to introductions.
