@@ -1,11 +1,10 @@
 [![Khaled Souf, co-founder and CPTO at Togethrust. Fractional CTO: AI from pilot to production](./assets/banner.png)](https://ksouf.com)
 
 Co-founder & CPTO at [Togethrust](https://togethrust.com), an ACPR-supervised French fintech
-digitizing diaspora savings, incubated at the HEC Paris Incubator and Station F, where we ship
-with AI behind review gates and human approval. Alongside it, I work selectively as a
-fractional CTO for Seed to Series B founders, getting AI from pilot to production, and run
-technical due diligence for investors. Nearly 20 years across France, Switzerland, Canada, the
-UAE and Tunisia.
+digitizing diaspora savings, incubated at the HEC Paris Incubator and Station F. Alongside it,
+I work selectively as a fractional CTO and technical advisor, mostly on getting AI from pilot
+to production, and run technical due diligence for investors. Nearly 20 years across France,
+Switzerland, Canada, the UAE and Tunisia.
 
 ## What I'm doing now
 
@@ -21,6 +20,11 @@ Blue Factory.
 
 We rebuilt the platform in 10 days and took activation from 24% to 96%.
 
+AI assistants write code across our repositories. Every change passes an automated review
+before it is committed, each contribution stays traceable, and production still needs a named
+human. [How we ship](https://ksouf.com/ai-native-sdlc.html) has the details, including what
+does not work yet. I'm also building agent harnesses; that work is in stealth for now.
+
 The regulation is what shapes the data model. A pool isn't a pot of money we hold. It's a set
 of bilateral loans between members, which is what the IFP registration requires and what makes
 the contracts enforceable. So every contribution and payout has to resolve into per-member
@@ -30,9 +34,10 @@ to who owes whom, and that answer is a contract.
 
 ## Advisory
 
-I ship AI to production inside a supervised fintech. I help other teams get theirs there. The
-problem comes first: AI goes where it earns its place over a simpler answer. I take at most two
-client engagements at a time, alongside Togethrust.
+I build a regulated fintech full-time. That is exactly why founders and investors bring me in.
+The question I get most now is how to move AI out of a pilot and into production. I answer it
+as a CTO who ships with AI every day, not as an AI researcher. I take at most two client
+engagements at a time, alongside Togethrust.
 
 | Engagement | Length | For | How it ends |
 | --- | --- | --- | --- |
@@ -40,10 +45,15 @@ client engagements at a time, alongside Togethrust.
 | Engineering Velocity & Tech Audit | 2 to 4 weeks | Series A to B founders and CEOs whose engineering is slowing growth | A scored diagnostic and the 2 or 3 highest-leverage actions |
 | Technical Due Diligence | 1 to 2 weeks | VCs and investors, before a term sheet or a round | An architecture, compliance and team risk memo for the investment committee |
 
-At a crypto bank in Zurich, one engagement brought 40% faster delivery and 35% lower cloud
-cost. At a mobility company in Dubai, I led four teams as interim head of engineering. I've
-also mentored 100+ developers. Details at [ksouf.com](https://ksouf.com), or [book a free
-30-min call](https://cal.com/khaled-souf-wthqet/discovery-call).
+Selected engagements:
+
+- **Bureau Veritas, Paris (with Industrial Logic):** 360° assessment of the Emerging Tech & AI
+  team, a hiring plan, and CI/CD coaching on the internal AI platform.
+- **Crypto bank, Zurich:** 40% faster delivery and 35% lower cloud cost.
+- **Mobility company, Dubai:** led four teams as interim head of engineering.
+
+I've also mentored 100+ developers. Details at [ksouf.com](https://ksouf.com), or
+[book a free 30-min call](https://cal.com/khaled-souf-wthqet/discovery-call).
 
 ## Origin
 
@@ -106,4 +116,4 @@ microservices at Alpes Craft 2023. The full list is at
 - **Email:** [khaled.souf@gmail.com](mailto:khaled.souf@gmail.com)
 - **Book a free 30-min call:** [cal.com/khaled-souf-wthqet](https://cal.com/khaled-souf-wthqet/discovery-call)
 
-For fractional CTO work, a tech audit, or technical due diligence, email me or book directly. I reply to specifics faster than to introductions.
+For fractional CTO work, AI deployment, a tech audit, or technical due diligence, email me or book directly. I reply to specifics faster than to introductions.
