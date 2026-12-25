@@ -50,7 +50,8 @@ Selected engagements:
 - **Crypto bank, Zurich:** 40% faster delivery and 35% lower cloud cost.
 - **Mobility company, Dubai:** led four teams as interim head of engineering.
 
-I've also mentored 100+ developers. Details at [ksouf.com](https://ksouf.com), or
+I've also mentored 100+ developers. Start with 10 questions,
+[Is your AI pilot ready for production?](https://ksouf.com/ai-production-check.html), or
 [book a free 30-min call](https://cal.com/khaled-souf-wthqet/discovery-call).
 
 ## Origin
@@ -92,8 +93,8 @@ I co-founded SOCRATES Canada (2019), and co-organized Software Crafters Montréa
 That's six of 8 podcasts. On stage: a workshop at Software Architecture Alliance 2024 in Munich
 (with Patrick Baumgartner), microservices at Alpes Craft 2023, a full-day workshop and a talk on
 naming (with Sepehr Namdar) at DDD Europe 2022, and in 2020, two talks on legacy code at The
-Legacy of SoCraTes and one at I.T.A.K.E Unconference. More at
-[ksouf.com/talks.html](https://ksouf.com/talks.html).
+Legacy of SoCraTes and one at I.T.A.K.E Unconference. [Full list](https://ksouf.com/talks.html).
+Hosts and organizers: [speaker kit](https://ksouf.com/speaker.html).
 
 ## Selected work
 
@@ -111,7 +112,7 @@ Legacy of SoCraTes and one at I.T.A.K.E Unconference. More at
 
 ## Links
 
-- **Website:** [ksouf.com](https://ksouf.com)
+- **Website:** [ksouf.com](https://ksouf.com), [writing](https://ksouf.com/writing.html), and in French, [CTO à temps partagé](https://ksouf.com/cto-temps-partage.html)
 - **LinkedIn:** [khaled-souf-cto](https://www.linkedin.com/in/khaled-souf-cto/)
 - **Togethrust:** [togethrust.com](https://togethrust.com)
 - **Email:** [khaled.souf@gmail.com](mailto:khaled.souf@gmail.com)
