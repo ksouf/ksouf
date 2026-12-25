@@ -1,10 +1,9 @@
 [![Khaled Souf, co-founder and CPTO at Togethrust. Fractional CTO: AI from pilot to production](./assets/banner.png)](https://ksouf.com)
 
-Co-founder & CPTO at [Togethrust](https://togethrust.com), an ACPR-supervised French fintech
-digitizing diaspora savings, incubated at the HEC Paris Incubator and Station F. Alongside it,
-I work selectively as a fractional CTO and technical advisor, mostly on getting AI from pilot
-to production, and run technical due diligence for investors. Nearly 20 years across France,
-Switzerland, Canada, the UAE and Tunisia.
+I'm Co-founder & CPTO at [Togethrust](https://togethrust.com) and Fractional CTO. Togethrust is
+an ACPR-supervised fintech, incubated at the HEC Paris Incubator, that ships with AI behind
+review gates and human approval. I help Seed to Series B founders get AI from pilot to
+production. Nearly 20 years, five countries.
 
 ## What I'm doing now
 
@@ -18,7 +17,8 @@ ORIAS as an Intermédiaire en Financement Participatif (n°24006639) and supervi
 Banque de France. We came through the HEC Paris Incubator, Station F, Founder Institute and
 Blue Factory.
 
-We rebuilt the platform in 10 days and took activation from 24% to 96%.
+We rebuilt the platform in 10 days, including the mobile, database and cloud migrations, and
+took activation from 24% to 96%.
 
 AI assistants write code across our repositories. Every change passes an automated review
 before it is committed, each contribution stays traceable, and production still needs a named
@@ -84,12 +84,15 @@ I co-founded SOCRATES Canada (2019), and co-organized Software Crafters Montréa
 
 - [The challenges of Fractional CTOs](https://podcast.ausha.co/tech-lead-corner-3/khaled-souf-les-enjeux-des-fractional-cto), Tech Lead Corner #14 (French)
 - [Building Self-Sustaining Systems in Tech Organizations](https://open.spotify.com/episode/5Gej3iO47yoTFOWrhWkEmP), Better Tech Leadership #90
+- [Crossing the TDD Chasm and Ensemble Traps](https://www.youtube.com/watch?v=XFHzZMlckzU), The Mob Mentality Show
 - [Track Down Dead Code and Delete It](https://maintainable.fm/episodes/khaled-souf-track-down-dead-code-and-delete-it), Maintainable
 - [Interview micro-services](https://lescastcodeurs.com/2020/07/08/lcc-235-interview-micro-services-avec-@ygrenzinger-et-@khaledsouf/), Les Cast Codeurs #235 (French)
 - [The Value of Creating Value](https://devjourney.info/Guests/90-KhaledSouf.html), DevJourney #90
 
-I ran a full-day workshop and gave a talk on naming at DDD Europe 2022, and spoke on
-microservices at Alpes Craft 2023. The full list is at
+That's six of 8 podcasts. On stage: a workshop at Software Architecture Alliance 2024 in Munich
+(with Patrick Baumgartner), microservices at Alpes Craft 2023, a full-day workshop and a talk on
+naming (with Sepehr Namdar) at DDD Europe 2022, and in 2020, two talks on legacy code at The
+Legacy of SoCraTes and one at I.T.A.K.E Unconference. More at
 [ksouf.com/talks.html](https://ksouf.com/talks.html).
 
 ## Selected work
